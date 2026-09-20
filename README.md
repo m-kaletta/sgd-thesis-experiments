@@ -1,4 +1,4 @@
-# Simulation Framework
+# SGD Simulation Framework
 This repository contains a framework for studying the stochastic gradient descent (SGD) solver on various objective functions. 
 It contains the source code implementing the measurements of a bachelor thesis in mathematics, investigating how the SGD method behaves in comparison to the GD method, depending on the noise structure and intensity for different types of objectives. 
 While not actively maintained, it can be used to reproduce the results of the thesis or to build on top of it by creating a fork or copying certain parts. 
