@@ -3,7 +3,7 @@ This repository contains a framework for studying the stochastic gradient descen
 It contains the source code implementing the measurements of a bachelor thesis in mathematics, investigating how the SGD method behaves in comparison to the GD method, depending on the noise structure and intensity for different types of objectives. 
 While not actively maintained, it can be used to reproduce the results of the thesis or to build on top of it by creating a fork or copying certain parts. 
 
-The `stochplot` folder is a copy of [stochplot](https://github.com/m-kaletta/stochplot). 
+The `stochplot` folder is a copy of [stochplot](https://github.com/m-kaletta/stochplot) at release v0.1.0-beta (commit 65ec36c). 
 The source is included to ensure reproducibility of the thesis results. 
 
 For the usage of the components, see the unittests in `tests\` and the scripts in `visualizations\` and `measurements\`. 
